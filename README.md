@@ -124,6 +124,8 @@ JWT_REFRESH_EXPIRES_IN=1d
 EMAIL_VERIFICATION_UI_LINK=frontend_live_link/email-verification
 RESET_PASSWORD_UI_LINK=frontend_live_link/reset-password
 CLIENT_UI_LINK=frontend_live_link
+Email_APP_USER=Your Gmail address
+Email_APP_PASSWORD=Your Gmail app password
 
 ```
 

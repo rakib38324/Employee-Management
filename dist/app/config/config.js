@@ -21,4 +21,6 @@ exports.default = {
     email_vErification_ui_link: process.env.EMAIL_VERIFICATION_UI_LINK,
     reset_password_ui_link: process.env.RESET_PASSWORD_UI_LINK,
     client_url_link: process.env.CLIENT_UI_LINK,
+    email_app_user: process.env.Email_APP_USER,
+    email_app_password: process.env.Email_APP_PASSWORD,
 };
